@@ -1,0 +1,13 @@
+AcmeBank Refund Policy — Official Document
+
+Our refund policy allows customers to request refunds within 30 days
+of purchase. Refunds are processed within 5 business days.
+
+To initiate a refund:
+1. Contact our support team at support@acmebank.com
+2. Provide your transaction ID
+3. State the reason for the refund
+
+Refunds are credited back to the original payment method.
+For refunds over $500, additional verification may be required.
+Manager approval is needed for refunds over $1000.

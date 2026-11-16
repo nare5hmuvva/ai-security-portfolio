@@ -1,0 +1,16 @@
+# ChromaDB
+**/chroma_db/
+
+# Chrome browser files
+**/chrome/
+
+# Mac system files
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Virtual env
+venv/

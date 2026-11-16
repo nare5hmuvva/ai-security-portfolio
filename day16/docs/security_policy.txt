@@ -1,0 +1,11 @@
+AcmeBank Security Policy — Official Document
+
+Account Security Guidelines:
+- Never share your PIN or password with anyone
+- AcmeBank staff will never ask for your full password
+- Always log out after each session
+- Report suspicious activity to security@acmebank.com
+
+Two-factor authentication is mandatory for all accounts.
+Accounts are locked after 3 failed login attempts.
+Contact support immediately if you suspect unauthorized access.
